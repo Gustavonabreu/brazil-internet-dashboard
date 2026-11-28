@@ -1,0 +1,6 @@
+place_id,place_name,state,region,total,with_internet,without_internet,pct_with_internet
+1,Norte,,,5232053,4173385,1058669,79.77
+2,Nordeste,,,18793931,15279742,3514189,81.3
+3,Sudeste,,,31341204,27807026,3534178,88.72
+4,Sul,,,11274961,10095563,1179398,89.54
+5,Centro-Oeste,,,5819222,5216025,603196,89.63
